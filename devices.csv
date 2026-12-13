@@ -1,0 +1,5 @@
+name,ip,port
+Google DNS,8.8.8.8,53
+Cloudflare DNS,1.1.1.1,443
+Home Router,192.168.5.1,80
+Fake Device,10.99.99.99,22
